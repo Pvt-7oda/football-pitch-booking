@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102820">
+<meta name="description" content="ملاعبنا — احجز ملعب كرة القدم ونظّم ماتشك.">
+<title>ملاعبنا | احجز ماتشك</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/extras.css">
+</head>
+<body data-page="home">
+<div class="app">
+<header class="topbar">
+<a class="brand" href="index.html"><span class="brand-mark">⚽</span><span>ملاعبنا<small>احجزها والعبها</small></span></a>
+<nav class="main-nav" aria-label="القائمة الرئيسية"><a href="index.html" data-nav="home">الرئيسية</a><a href="pitches.html" data-nav="pitches">الملاعب</a><a href="my-bookings.html" data-nav="my-bookings">حجوزاتي</a><a href="tools.html" data-nav="tools">أدوات الماتش</a><a href="game.html" data-nav="game">ضربات الجزاء 🥅</a><a href="about.html" data-nav="about">عن المشروع</a><a href="admin.html" data-nav="admin">لوحة الإدارة</a></nav>
+<div class="top-actions">
+<button class="icon-btn" id="darkToggle" aria-label="الوضع الليلي">🌙</button>
+<div class="theme-control"><button class="theme-toggle" data-theme-toggle title="اختيار ألوان الموقع" aria-label="اختيار ألوان الموقع">🎨</button><div class="theme-picker hidden" id="themePicker"><span>اختار جوّ الملعب</span><button data-theme-choice="theme-green"><i class="swatch swatch-green"></i><b>الملعب الأخضر</b><small>حيوية وطبيعة</small></button><button data-theme-choice="theme-ocean"><i class="swatch swatch-ocean"></i><b>موجة المحيط</b><small>أزرق وتركواز</small></button><button data-theme-choice="theme-violet"><i class="swatch swatch-violet"></i><b>نيون بنفسجي</b><small>ليل وأضواء</small></button><button data-theme-choice="theme-sunset"><i class="swatch swatch-sunset"></i><b>غروب الملاعب</b><small>برتقالي دافئ</small></button><button data-theme-choice="theme-neon"><i class="swatch swatch-neon"></i><b>طاقة النيون</b><small>تركواز لامع</small></button></div></div>
+<button class="btn ghost small" id="accountButton">دخول</button>
+<a class="btn primary small admin-link" href="admin.html">الإدارة ↗</a>
+<button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+</div>
+</header>
+<section class="hero hero-home"><div class="hero-copy"><span class="eyebrow"><i class="pulse-dot"></i> الماتش الجاي يبدأ من هنا</span><h1>لمّ فريقك.<br><em>واحجز الملعب.</em></h1><p>اختار وقتك، اعرف المتاح، وثبّت الحجز في دقايق. كل تفاصيل الماتش في مكان واحد.</p><div class="hero-actions"><a class="btn lime" href="pitches.html">اختار ملعبك <span>←</span></a><a class="btn outline-light" href="about.html">اكتشف النظام</a></div><div class="hero-proof"><span>⚡ حجز سريع</span><span>🔒 مواعيد واضحة</span><span>⚽ ٣ ملاعب جاهزة</span></div></div><div class="hero-visual"><div class="stadium-glow"></div><div class="field-graphic"><div class="field-line midline"></div><div class="field-circle"></div><div class="field-box box-a"></div><div class="field-box box-b"></div><div class="goal goal-a"></div><div class="goal goal-b"></div><i class="player-marker marker-1"></i><i class="player-marker marker-2"></i><i class="player-marker marker-3"></i><i class="player-marker marker-4"></i><i class="player-marker marker-5"></i><i class="player-marker marker-6"></i><div class="moving-ball">⚽</div><div class="field-stamp">MATCH<br>DAY</div></div><div class="floating-score"><span id="heroLabel">مواعيد متاحة النهارده</span><strong id="availabilityHero">—</strong><small id="heroNote">اختار ملعبك</small></div><div class="hero-orbit">✦</div></div></section>
+<main class="home-content"><section class="quick-stats"><article><span class="stat-icon">⚽</span><div><b>٣ ملاعب</b><small>اختيارات مختلفة لفريقك</small></div></article><article><span class="stat-icon">🕒</span><div><b id="homeAvailable">٤٨ موعد</b><small>من ٨ صباحًا حتى منتصف الليل</small></div></article><article><span class="stat-icon">⚡</span><div><b>حجز في دقايق</b><small>اختار واثبت معادك</small></div></article><article><span class="stat-icon">🎟️</span><div><b id="homeMyBookings">ابدأ أول حجز</b><small>تابع ماتشاتك من حسابك</small></div></article></section><section class="home-section"><div class="section-head"><div><span class="section-kicker">اختار أسلوب لعبك</span><h2>ملعبك مستنيك</h2><p>من ماتش خماسي سريع لتمرين فريق كامل.</p></div><a class="text-link" href="pitches.html">كل الملاعب ←</a></div><div class="feature-grid"><a href="pitches.html?type=خماسي" class="home-card card-green"><span class="card-number">01</span><div class="mini-pitch">⚽</div><small>سرعة ومهارة</small><h3>ماتش خماسي</h3><span class="card-arrow">↙</span></a><a href="pitches.html?type=سباعي" class="home-card card-lime"><span class="card-number">02</span><div class="mini-pitch">⚽</div><small>مساحة أكبر للفريق</small><h3>ماتش سباعي</h3><span class="card-arrow">↙</span></a><a href="pitches.html?type=تدريب" class="home-card card-orange"><span class="card-number">03</span><div class="mini-pitch">⚽</div><small>ظبط التمرين</small><h3>حصة تدريب</h3><span class="card-arrow">↙</span></a></div></section><section class="home-section"><div class="section-head"><div><span class="section-kicker">جديد في ملاعبنا</span><h2>أكتر من مجرد حجز</h2></div></div><div class="new-features"><a class="info-card" href="tools.html#teams"><span>🎲</span><h3>قرعة الفرق</h3><p>قسّم اللعيبة لفرق متوازنة حسب المستوى.</p></a><a class="info-card" href="tools.html#split"><span>💰</span><h3>قسمة الحساب</h3><p>اعرف كل واحد عليه كام في ثانية.</p></a><a class="info-card" href="tools.html#league"><span>🏆</span><h3>دوري مصغر</h3><p>جدول ماتشات وترتيب تلقائي.</p></a><a class="info-card" href="game.html"><span>🥅</span><h3>العب واكسب</h3><p>سجّل ٤ ضربات جزاء وخد خصم ١٠٪.</p></a></div></section><section class="home-banner"><div><span class="section-kicker">الماتش مش محتاج تخطيط كتير</span><h2>قول لنا ميزانيتك ووقتكم…<br>وإحنا نرشح الأنسب.</h2><p>مساعد الحجز الذكي يقارن الأسعار والمواعيد المتاحة ويطلع لك اقتراح مباشر.</p><a class="btn primary" href="pitches.html#smart-match">جرّب مساعد الحجز ↗</a></div><div class="banner-ball">⚽</div></section></main>
+</div>
+<div class="modal-back" id="modalBack"><section class="modal" id="modal" role="dialog" aria-modal="true" tabindex="-1"></section></div>
+<div class="toast" id="toast" role="status"></div>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">⚽</span><span>ملاعبنا<small>من أول حجز لحد صافرة البداية</small></span></a><span>© ٢٠٢٦ ملاعبنا · نسخة عرض تعليمية</span></footer>
+<noscript><p style="text-align:center;padding:20px">الموقع محتاج تفعيل JavaScript.</p></noscript>
+<script src="assets/js/core.js" defer></script><script src="assets/js/booking.js" defer></script>
+</body>
+</html>

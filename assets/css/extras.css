@@ -1,0 +1,95 @@
+/* ملاعبنا — إضافات النسخة الثانية والوضع الليلي */
+:root{--surface:#fff;--soft:#f1f6eb}
+img,canvas{max-width:100%}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+textarea{font:inherit;color:inherit}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn.danger{background:#b8423c;color:#fff}
+.main-nav a{white-space:nowrap}
+.icon-btn{width:35px;height:35px;border:1px solid var(--line);border-radius:11px;background:var(--surface);cursor:pointer;font-size:15px;flex:none}
+.modal{position:relative}.modal:focus{outline:none}
+.modal-x{position:absolute;top:14px;left:14px;width:30px;height:30px;border:0;border-radius:50%;background:var(--soft);color:var(--ink);cursor:pointer}
+.modal .btn{text-align:center}
+.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:var(--surface)}
+.modal label.extra{display:flex;align-items:center;gap:9px;margin:0;padding:8px 11px;border:1px solid var(--line);border-radius:10px;font-weight:500;font-size:12px;cursor:pointer}
+.modal .extra input{width:auto}.extra b{margin-right:auto;font-size:11px}.extra:has(input:checked){border-color:var(--green);background:var(--soft)}
+.extras{display:grid;gap:6px}
+.two-cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.booking-total .big,.big{font-size:19px;color:var(--green)}
+.warn{grid-column:1/-1;color:#b46a1f}
+.share-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.coupon{display:inline-flex;gap:8px;align-items:center;border:1px dashed var(--green);border-radius:9px;padding:7px 11px;background:var(--soft);font-size:12px;margin:3px 0}
+.day-strip{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px}
+.day-chip{flex:1 0 66px;display:grid;gap:2px;padding:9px;border:1px solid var(--line);border-radius:13px;background:var(--surface);color:var(--ink);cursor:pointer}
+.day-chip small{font-size:10px;color:var(--muted)}.day-chip b{font-size:18px}
+.day-chip i{height:4px;border-radius:4px;background:linear-gradient(90deg,transparent calc(100% - var(--fill)*100%),#6fbf4a 0) var(--line)}
+.day-chip.active{border-color:var(--green);box-shadow:0 0 0 2px var(--green) inset}
+.slot.past{opacity:.35;cursor:not-allowed}.slot:disabled{pointer-events:auto}
+.price small{display:block}
+.rating-chip{position:absolute;top:14px;left:14px;font-style:normal;font-size:12px;font-weight:800;background:#fff;color:#8a5a00;border-radius:20px;padding:4px 10px}
+.empty.wide{grid-column:1/-1}
+.review{margin:6px 0;padding:10px;border-radius:10px;background:var(--soft);font-size:12px}.review b{color:#e0a100}.review small{display:block;color:var(--muted)}
+.stars{display:flex;justify-content:center;gap:4px;direction:ltr}.stars button{border:0;background:none;font-size:38px;color:var(--line);cursor:pointer}.stars button.on{color:#f2b41c}
+.sub-tabs{display:flex;gap:7px;margin:0 0 14px;flex-wrap:wrap}
+.loyalty{margin-top:13px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:15px 20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.loyalty small{display:block;color:var(--muted);font-size:11px}
+.stamps{display:flex;gap:7px}.stamps i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:2px dashed var(--line);font-style:normal;filter:grayscale(1);opacity:.35}.stamps i.on{filter:none;opacity:1;border-style:solid;border-color:var(--green)}
+.coupon-row{width:100%;display:flex;gap:7px;flex-wrap:wrap}
+.ticket-actions{flex-wrap:wrap}
+/* أدوات الماتش */
+.tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:19px;padding:22px;box-shadow:var(--shadow);scroll-margin-top:95px}
+.tool.full{grid-column:1/-1}.tool h2{margin:0 0 4px;font-size:20px}.tool>p{margin:0 0 12px;font-size:12px;color:var(--muted)}
+.form{display:grid;gap:10px}.form label{display:grid;gap:5px;font-size:12px;font-weight:700}
+.form input:not([type=checkbox]),.form select,.form textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--surface);color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>.grow{flex:1;min-width:130px}
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px;margin:12px 0}
+.team-card{border-radius:13px;padding:12px;color:#fff;background:#1f7a4d}.team-1{background:#c8662a}.team-2{background:#1f6f9c}.team-3{background:#6c4aa8}
+.team-card h4{margin:0;font-size:13px}.team-card h4 small{display:block;opacity:.8;font-weight:500}.team-card ol{padding-inline-start:20px;margin:8px 0 0;font-size:13px;line-height:1.9}
+.scoreboard{background:linear-gradient(135deg,var(--hero-a),var(--hero-b));color:#fff;border-radius:16px;padding:16px;text-align:center;margin-bottom:12px}
+.clock{font-size:52px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--lime);direction:ltr}
+.scores{display:grid;grid-template-columns:1fr 1fr;gap:12px}.score b{display:block;font-size:46px;line-height:1.2}.score button{border:1px solid #ffffff55;background:#ffffff18;color:#fff;border-radius:9px;padding:6px 15px;cursor:pointer;margin:2px}
+.fixtures{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:8px;margin:14px 0}
+.fixture{display:grid;grid-template-columns:28px 1fr 48px 8px 48px 1fr;gap:6px;align-items:center;font-size:12px;border:1px solid var(--line);border-radius:11px;padding:8px}
+.fixture input{width:100%;text-align:center;padding:6px 2px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}.fixture small{color:var(--muted)}
+#standings{overflow:auto}
+.preview{white-space:pre-line;background:var(--soft);border-radius:12px;padding:13px;font-size:13px;line-height:1.9;margin:12px 0}
+/* اللعبة */
+.game-wrap{max-width:760px;margin:auto;background:var(--surface);border:1px solid var(--line);border-radius:21px;padding:16px;box-shadow:var(--shadow)}
+#pitchCanvas{display:block;width:100%;aspect-ratio:720/460;border-radius:14px;cursor:crosshair;touch-action:manipulation}
+.game-hud{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;font-size:13px}
+.shot-dots{display:flex;gap:6px}.shot-dots i{width:30px;height:30px;border-radius:50%;border:2px dashed var(--line);display:grid;place-items:center;font-style:normal}.shot-dots .goal-dot{border-style:solid;border-color:#5bab3c}.shot-dots .miss-dot{border-style:solid;border-color:#c9554e;color:#c9554e}
+#gameResult{margin:13px 0 0;min-height:32px;text-align:center;font-size:13px}
+/* الإدارة */
+#scheduleGrid .calendar-slot{text-align:right;color:var(--ink);font:inherit;cursor:pointer}#scheduleGrid .calendar-slot:disabled{cursor:default;opacity:.55}#scheduleGrid small{display:block}
+.admin-section .chart{height:170px}
+.heatmap{display:grid;grid-template-columns:62px repeat(16,minmax(19px,1fr));gap:3px;font-size:10px;overflow:auto}
+.heatmap b{font-weight:600;color:var(--muted);align-self:center}
+.heatmap i{height:21px;border-radius:5px;background:color-mix(in srgb,#2f9a4f calc(var(--heat)*100%),var(--line))}
+.check-label{display:flex;gap:6px;align-items:center;font-size:12px}
+.file-btn{position:relative;overflow:hidden;cursor:pointer}.file-btn input{position:absolute;opacity:0;width:1px!important;height:1px;padding:0!important;pointer-events:none}.file-btn:focus-within{outline:3px solid var(--orange)}
+.new-features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.new-features a{display:block}
+/* الشريط العلوي على الشاشات المتوسطة */
+@media(max-width:1120px){.topbar{height:70px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:68px;right:3%;left:3%;background:var(--surface);padding:10px;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 50px #0003;flex-direction:column;align-items:stretch}.main-nav.mobile-open{display:flex}.main-nav a{font-size:13px}}
+@media(max-width:900px){.tool-grid{grid-template-columns:1fr}.new-features{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.top-actions .admin-link{display:none}.two-cols{grid-template-columns:1fr}.tool{padding:16px}.brand small{display:none}.hero-home{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:430px){.topbar .brand>span:last-child{display:none}.new-features{grid-template-columns:1fr}}
+/* الوضع الليلي */
+body.dark{--paper:#0d1512;--surface:#15211c;--soft:#1d2d26;--ink:#e8f1eb;--line:#2a3b33;--muted:#93a89c;--surface-accent:#1b2f27;--shadow:0 18px 50px #0006;color-scheme:dark}
+body.dark :is(.topbar,.site-footer,.quick-stats,.pitch,.panel,.ticket,.profile-card,.profile-empty,.loyalty,.info-card,.faq-grid details,.admin-gate,.admin-tabs button:not(.active),.modal,.theme-picker,.theme-picker button,.slot,.slot-periods button:not(.active),.field,.empty,.calendar-slot,.admin-stats .stat,.floating-score,.theme-toggle,.admin-section .toolbar select,.admin-section .toolbar input,.modal input,.modal select){background:var(--surface);color:var(--ink);border-color:var(--line)}
+body.dark :is(.page-intro,.booking-help,.booking-total,.detail-list li,.ghost,.main-nav a:hover,.main-nav a.active,.menu-toggle,.stat-icon,.ticket-date,.member-chip,.time-pill,.stat,.compare-head,.compare-table>b,.theme-picker button.chosen,.theme-picker button:hover,.search-input,.gate-row input){background:var(--soft);color:var(--ink);border-color:var(--line)}
+body.dark.dark .home-banner{background:var(--soft)!important}
+body.dark :is(.home-banner p,.page-intro-stats,.main-nav a,.ticket-info p,.booking-help p,.slot-periods button){color:var(--muted)}
+body.dark :is(.text-link,.details-link,.price,.section-kicker,.big,.floating-score strong,.compare-table>strong,.compare-pick.selected){color:var(--lime)}
+body.dark .slot.busy{background:#101a16;color:#56685e}
+body.dark .slot-periods button.active,body.dark .main-nav a.active{color:#fff}
+body.dark .field :is(input,select){color:var(--ink)}
+body.dark option{background:#15211c;color:#e8f1eb}
+body.dark :is(.calendar-slot.busy){background:#33201d}
+body.dark :is(.calendar-slot.blocked){background:#101a16}
+/* وضوح العناوين، ومنع إعادة حركة الكروت مع كل تحديث */
+.page-intro h1 em{color:var(--green)}body.dark .page-intro h1 em{color:var(--lime)}
+.pitch-grid.settled .pitch,.booking-list.settled .ticket{animation:none}
+body.dark :is(.progress,.occupancy-row .progress){background:var(--line)}
+body.dark .chart-col i{background:var(--lime)}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102820">
+<meta name="description" content="ملاعبنا — احجز ملعب كرة القدم ونظّم ماتشك.">
+<title>أدوات الماتش | ملاعبنا</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/extras.css">
+</head>
+<body data-page="tools">
+<div class="app">
+<header class="topbar">
+<a class="brand" href="index.html"><span class="brand-mark">⚽</span><span>ملاعبنا<small>احجزها والعبها</small></span></a>
+<nav class="main-nav" aria-label="القائمة الرئيسية"><a href="index.html" data-nav="home">الرئيسية</a><a href="pitches.html" data-nav="pitches">الملاعب</a><a href="my-bookings.html" data-nav="my-bookings">حجوزاتي</a><a href="tools.html" data-nav="tools">أدوات الماتش</a><a href="game.html" data-nav="game">ضربات الجزاء 🥅</a><a href="about.html" data-nav="about">عن المشروع</a><a href="admin.html" data-nav="admin">لوحة الإدارة</a></nav>
+<div class="top-actions">
+<button class="icon-btn" id="darkToggle" aria-label="الوضع الليلي">🌙</button>
+<div class="theme-control"><button class="theme-toggle" data-theme-toggle title="اختيار ألوان الموقع" aria-label="اختيار ألوان الموقع">🎨</button><div class="theme-picker hidden" id="themePicker"><span>اختار جوّ الملعب</span><button data-theme-choice="theme-green"><i class="swatch swatch-green"></i><b>الملعب الأخضر</b><small>حيوية وطبيعة</small></button><button data-theme-choice="theme-ocean"><i class="swatch swatch-ocean"></i><b>موجة المحيط</b><small>أزرق وتركواز</small></button><button data-theme-choice="theme-violet"><i class="swatch swatch-violet"></i><b>نيون بنفسجي</b><small>ليل وأضواء</small></button><button data-theme-choice="theme-sunset"><i class="swatch swatch-sunset"></i><b>غروب الملاعب</b><small>برتقالي دافئ</small></button><button data-theme-choice="theme-neon"><i class="swatch swatch-neon"></i><b>طاقة النيون</b><small>تركواز لامع</small></button></div></div>
+<button class="btn ghost small" id="accountButton">دخول</button>
+<a class="btn primary small admin-link" href="admin.html">الإدارة ↗</a>
+<button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+</div>
+</header>
+<main class="page-wrap">
+<section class="page-intro compact-intro"><span class="section-kicker">قبل الماتش وأثناءه</span><h1>أدوات <em>الماتش</em></h1><p>قرعة، حساب، تايمر، دوري، وإعلان للعيبة الناقصة.</p></section>
+<div class="tool-grid">
+<section class="tool" id="teams"><h2>🎲 قرعة الفرق</h2><p>اسم في كل سطر. ممكن تكتب المستوى من ١ لـ ١٠ بعد الاسم (مثال: كريم 8).</p>
+<div class="form"><textarea id="players" rows="8" aria-label="أسماء اللاعبين" placeholder="أحمد 9&#10;محمود 6&#10;كريم 8&#10;يوسف 5"></textarea>
+<div class="row"><select id="teamCount" class="grow" aria-label="عدد الفرق"><option value="2">فريقين</option><option value="3">٣ فرق</option><option value="4">٤ فرق</option></select><button class="btn primary" id="drawBtn">اعمل القرعة</button></div></div>
+<div class="teams" id="teamsOut"></div>
+<div class="row hidden" id="teamShare"><button class="btn lime small" id="teamWa">واتساب 💬</button><button class="btn ghost small" id="teamCopy">نسخ</button></div></section>
+
+<section class="tool" id="split"><h2>💰 قسمة الحساب</h2><p>مين عليه كام؟ من غير خناقات.</p>
+<div class="form"><label>إجمالي الحجز<input id="splitTotal" type="number" min="0" value="500"></label><label>عدد اللعيبة<input id="splitPlayers" type="number" min="1" value="10"></label><label>العربون المدفوع<input id="splitPaid" type="number" min="0" value="100"></label></div>
+<div class="booking-total" id="splitResult"></div><button class="btn lime small" id="splitWa">ابعت الحساب على واتساب</button></section>
+
+<section class="tool" id="timer"><h2>⏱️ لوحة النتيجة</h2><p>تايمر بصافرة نهاية وعداد أهداف.</p>
+<div class="scoreboard"><div class="clock" id="clock">30:00</div><div class="scores"><div class="score"><span>الفريق الأول</span><b id="score0">٠</b><button data-goal="0" data-by="1">+ جول</button><button data-goal="0" data-by="-1" aria-label="إنقاص هدف">−</button></div><div class="score"><span>الفريق التاني</span><b id="score1">٠</b><button data-goal="1" data-by="1">+ جول</button><button data-goal="1" data-by="-1" aria-label="إنقاص هدف">−</button></div></div></div>
+<div class="row form"><input id="minutes" class="grow" type="number" min="1" max="120" value="30" aria-label="مدة الماتش بالدقائق"><button class="btn primary" id="clockStart">▶ ابدأ</button><button class="btn ghost" id="clockReset">تصفير</button><button class="btn lime" id="whistle">📯 صافرة</button></div></section>
+
+<section class="tool" id="need"><h2>📣 ناقصنا لعيبة</h2><p>جهّز إعلان وابعته لجروب الصحاب.</p>
+<div class="form"><div class="two-cols"><label>العدد<input id="needCount" type="number" min="1" max="20" value="2"></label><label>المركز<select id="needRole"><option>أي مركز</option><option>حارس مرمى</option><option>دفاع</option><option>وسط</option><option>هجوم</option></select></label></div>
+<label>الملعب<select id="needPitch"><option>ملعب النجوم</option><option>ملعب الأبطال</option><option>ملعب التدريب</option></select></label><label>المعاد<input id="needWhen" maxlength="60" placeholder="مثال: الخميس الساعة ٩"></label></div>
+<div class="preview" id="needPreview"></div><div class="row"><button class="btn lime small" id="needWa">واتساب 💬</button><button class="btn ghost small" id="needCopy">نسخ</button></div></section>
+
+<section class="tool full" id="league"><h2>🏆 دوري مصغر</h2><p>من ٣ لـ ٨ فرق. اكتب النتايج والترتيب يتحسب لوحده ويتحفظ.</p>
+<div class="form"><textarea id="leagueTeams" rows="4" aria-label="أسماء الفرق" placeholder="الصقور&#10;النمور&#10;الذئاب&#10;الأسود"></textarea><div><button class="btn primary" id="leagueBtn">اعمل جدول الدوري</button></div></div>
+<div id="leagueArea" class="hidden"><div class="fixtures" id="fixtures"></div><div class="admin-section active" id="standings"></div></div></section>
+</div></main>
+</div>
+<div class="modal-back" id="modalBack"><section class="modal" id="modal" role="dialog" aria-modal="true" tabindex="-1"></section></div>
+<div class="toast" id="toast" role="status"></div>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">⚽</span><span>ملاعبنا<small>من أول حجز لحد صافرة البداية</small></span></a><span>© ٢٠٢٦ ملاعبنا · نسخة عرض تعليمية</span></footer>
+<noscript><p style="text-align:center;padding:20px">الموقع محتاج تفعيل JavaScript.</p></noscript>
+<script src="assets/js/core.js" defer></script><script src="assets/js/tools.js" defer></script>
+</body>
+</html>

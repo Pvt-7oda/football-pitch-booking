@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102820">
+<meta name="description" content="ملاعبنا — احجز ملعب كرة القدم ونظّم ماتشك.">
+<title>حجوزاتي | ملاعبنا</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/extras.css">
+</head>
+<body data-page="my-bookings">
+<div class="app">
+<header class="topbar">
+<a class="brand" href="index.html"><span class="brand-mark">⚽</span><span>ملاعبنا<small>احجزها والعبها</small></span></a>
+<nav class="main-nav" aria-label="القائمة الرئيسية"><a href="index.html" data-nav="home">الرئيسية</a><a href="pitches.html" data-nav="pitches">الملاعب</a><a href="my-bookings.html" data-nav="my-bookings">حجوزاتي</a><a href="tools.html" data-nav="tools">أدوات الماتش</a><a href="game.html" data-nav="game">ضربات الجزاء 🥅</a><a href="about.html" data-nav="about">عن المشروع</a><a href="admin.html" data-nav="admin">لوحة الإدارة</a></nav>
+<div class="top-actions">
+<button class="icon-btn" id="darkToggle" aria-label="الوضع الليلي">🌙</button>
+<div class="theme-control"><button class="theme-toggle" data-theme-toggle title="اختيار ألوان الموقع" aria-label="اختيار ألوان الموقع">🎨</button><div class="theme-picker hidden" id="themePicker"><span>اختار جوّ الملعب</span><button data-theme-choice="theme-green"><i class="swatch swatch-green"></i><b>الملعب الأخضر</b><small>حيوية وطبيعة</small></button><button data-theme-choice="theme-ocean"><i class="swatch swatch-ocean"></i><b>موجة المحيط</b><small>أزرق وتركواز</small></button><button data-theme-choice="theme-violet"><i class="swatch swatch-violet"></i><b>نيون بنفسجي</b><small>ليل وأضواء</small></button><button data-theme-choice="theme-sunset"><i class="swatch swatch-sunset"></i><b>غروب الملاعب</b><small>برتقالي دافئ</small></button><button data-theme-choice="theme-neon"><i class="swatch swatch-neon"></i><b>طاقة النيون</b><small>تركواز لامع</small></button></div></div>
+<button class="btn ghost small" id="accountButton">دخول</button>
+<a class="btn primary small admin-link" href="admin.html">الإدارة ↗</a>
+<button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+</div>
+</header>
+<main class="page-wrap"><section class="page-intro compact-intro"><span class="section-kicker">كل ماتشاتك هنا</span><h1>حجوزاتي <em>في مكان واحد</em></h1><p>تابع حجوزاتك، تفاصيل الملعب، وحالة العربون.</p></section><section class="account-banner" id="profileArea"></section><section id="loyalty"></section><section class="booking-list-wrap"><div class="section-head"><div><span class="section-kicker">جدولك الرياضي</span><h2>ماتشاتك</h2></div><a class="btn primary small" href="pitches.html">＋ احجز ماتش جديد</a></div><div class="sub-tabs slot-periods"><button data-mine="upcoming">القادمة (<b>0</b>)</button><button data-mine="past">السابقة (<b>0</b>)</button><button data-mine="cancelled">الملغية (<b>0</b>)</button></div><div id="myBookings" class="booking-list"></div></section><section class="booking-help"><span>💡</span><div><b>خلي فريقك جاهز</b><p>راجع الموعد والمكان، ووصل قبل بداية الحجز بشوية عشان تلحقوا تسخنوا.</p></div></section></main>
+</div>
+<div class="modal-back" id="modalBack"><section class="modal" id="modal" role="dialog" aria-modal="true" tabindex="-1"></section></div>
+<div class="toast" id="toast" role="status"></div>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">⚽</span><span>ملاعبنا<small>من أول حجز لحد صافرة البداية</small></span></a><span>© ٢٠٢٦ ملاعبنا · نسخة عرض تعليمية</span></footer>
+<noscript><p style="text-align:center;padding:20px">الموقع محتاج تفعيل JavaScript.</p></noscript>
+<script src="assets/js/core.js" defer></script><script src="assets/js/booking.js" defer></script>
+</body>
+</html>

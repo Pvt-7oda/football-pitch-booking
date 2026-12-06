@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102820">
+<meta name="description" content="ملاعبنا — احجز ملعب كرة القدم ونظّم ماتشك.">
+<title>الملاعب والحجز | ملاعبنا</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/extras.css">
+</head>
+<body data-page="pitches">
+<div class="app">
+<header class="topbar">
+<a class="brand" href="index.html"><span class="brand-mark">⚽</span><span>ملاعبنا<small>احجزها والعبها</small></span></a>
+<nav class="main-nav" aria-label="القائمة الرئيسية"><a href="index.html" data-nav="home">الرئيسية</a><a href="pitches.html" data-nav="pitches">الملاعب</a><a href="my-bookings.html" data-nav="my-bookings">حجوزاتي</a><a href="tools.html" data-nav="tools">أدوات الماتش</a><a href="game.html" data-nav="game">ضربات الجزاء 🥅</a><a href="about.html" data-nav="about">عن المشروع</a><a href="admin.html" data-nav="admin">لوحة الإدارة</a></nav>
+<div class="top-actions">
+<button class="icon-btn" id="darkToggle" aria-label="الوضع الليلي">🌙</button>
+<div class="theme-control"><button class="theme-toggle" data-theme-toggle title="اختيار ألوان الموقع" aria-label="اختيار ألوان الموقع">🎨</button><div class="theme-picker hidden" id="themePicker"><span>اختار جوّ الملعب</span><button data-theme-choice="theme-green"><i class="swatch swatch-green"></i><b>الملعب الأخضر</b><small>حيوية وطبيعة</small></button><button data-theme-choice="theme-ocean"><i class="swatch swatch-ocean"></i><b>موجة المحيط</b><small>أزرق وتركواز</small></button><button data-theme-choice="theme-violet"><i class="swatch swatch-violet"></i><b>نيون بنفسجي</b><small>ليل وأضواء</small></button><button data-theme-choice="theme-sunset"><i class="swatch swatch-sunset"></i><b>غروب الملاعب</b><small>برتقالي دافئ</small></button><button data-theme-choice="theme-neon"><i class="swatch swatch-neon"></i><b>طاقة النيون</b><small>تركواز لامع</small></button></div></div>
+<button class="btn ghost small" id="accountButton">دخول</button>
+<a class="btn primary small admin-link" href="admin.html">الإدارة ↗</a>
+<button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+</div>
+</header>
+<main class="page-wrap"><section class="page-intro"><span class="section-kicker">اختار المعاد اللي يناسبك</span><h1>الملاعب <em>والمواعيد</em></h1><p>كل ملعب له طابعه. اختار فريقك وشوف المواعيد المتاحة لحظيًا.</p><div class="page-intro-stats"><span>⚽ <b>٣</b> ملاعب</span><span>🕒 مواعيد كل ساعة</span><span>🔒 العربون يحفظ حجزك</span></div></section><section id="smart-match" class="match-assistant" aria-label="مساعد الحجز الذكي"><div class="assistant-copy"><span class="assistant-kicker">مساعد الحجز الذكي</span><h2>قول لنا ماتشك عامل إزاي</h2><p>حدد حجم الفريق والوقت والميزانية، ونرشح لك ملعبًا وموعدًا متاحين فورًا.</p><div class="assistant-fields"><label>حجم الفريق<select id="teamType"><option value="all">أي عدد</option><option value="5">خماسي</option><option value="7">سباعي</option></select></label><label>الوقت المفضل<select id="timePreference"><option value="any">أي وقت</option><option value="morning">الصبح · ٨–١٢</option><option value="day">الظهر · ١٢–٥</option><option value="evening">المساء · ٥–١٢</option></select></label><label>الميزانية القصوى<select id="budget"><option value="all">كل الأسعار</option><option value="400">٤٠٠ جنيه</option><option value="600">٦٠٠ جنيه</option><option value="800">٨٠٠ جنيه</option></select></label><button id="findMatch" class="btn lime">رشّح لي ملعبًا ←</button></div><div id="matchResult" class="match-result" aria-live="polite"></div></div><div class="assistant-art"><div class="orb">⚽</div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><span class="art-label">MATCH<br>DAY</span></div></section>
+<section class="pitches-section"><div class="section-head"><div><span class="section-kicker">الاختيارات المتاحة</span><h2>حدد ملعبك وميعادك</h2><p>المواعيد من ٨ صباحًا حتى ١٢ منتصف الليل · الحجز ساعة كاملة.</p></div><div><button id="onlyFavorites" class="btn ghost small favorite-filter">♡ المفضلة فقط</button><span id="availabilityCount" class="availability-count"></span></div></div><div class="filters"><div class="field"><label for="date">تاريخ الماتش</label><input id="date" type="date"></div><div class="field"><label for="area">نوع الملعب</label><select id="area"><option value="all">كل الملاعب</option><option value="خماسي">خماسي</option><option value="سباعي">سباعي</option><option value="تدريب">تدريب</option></select></div><div class="field"><label for="sortPrices">ترتيب السعر</label><select id="sortPrices"><option value="low">الأقل سعرًا</option><option value="high">الأعلى سعرًا</option></select></div></div><div class="day-strip" id="dayStrip" aria-label="اختيار سريع لليوم"></div><div class="slot-periods" id="slotPeriods"><span>الفترة:</span><button class="active" data-period="all">اليوم كله</button><button data-period="morning">الصبح ٨–١٢</button><button data-period="day">الظهر ١٢–٥</button><button data-period="evening">المساء ٥–١٢</button></div><div class="pitch-grid" id="pitchGrid"></div><aside id="compareTray" class="compare-tray hidden"><span id="compareSummary">اختار ملعبين للمقارنة</span><div><button id="compareNow" class="btn lime small" disabled>قارن الملعبين</button><button id="clearCompare" class="btn ghost small">مسح</button></div></aside></section></main>
+</div>
+<div class="modal-back" id="modalBack"><section class="modal" id="modal" role="dialog" aria-modal="true" tabindex="-1"></section></div>
+<div class="toast" id="toast" role="status"></div>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">⚽</span><span>ملاعبنا<small>من أول حجز لحد صافرة البداية</small></span></a><span>© ٢٠٢٦ ملاعبنا · نسخة عرض تعليمية</span></footer>
+<noscript><p style="text-align:center;padding:20px">الموقع محتاج تفعيل JavaScript.</p></noscript>
+<script src="assets/js/core.js" defer></script><script src="assets/js/booking.js" defer></script>
+</body>
+</html>
